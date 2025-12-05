@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_for_college/screens/employee_details.screen.dart';
 import 'listview_screen.dart';
 import 'gridview_screen.dart';
 import 'cardview_screen.dart';
@@ -123,6 +124,24 @@ class DashboardScreen extends StatelessWidget {
                         },
                       ),
                       const SizedBox(height: 20),
+                      const SizedBox(height: 20),
+                      _buildDashboardCard(
+                        context,
+                        title: 'Task',
+                        subtitle: 'Explore Task given by sir',
+                        icon: Icons.layers_rounded,
+                        gradient: LinearGradient(
+                          colors: [Colors.green.shade400, Colors.green.shade600],
+                        ),
+                        onTap: () {
+                          Navigator.push(
+                            context,
+                            MaterialPageRoute(
+                              builder: (context) => const EmployeeDetailsScreen(),
+                            ),
+                          );
+                        },
+                      ),
                     ],
                   ),
                 ),

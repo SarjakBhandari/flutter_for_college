@@ -8,4 +8,5 @@ class StudentModel {
     required this.lname,
     required this.city
 });
+  
 }
