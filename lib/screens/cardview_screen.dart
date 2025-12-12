@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_for_college/widgets/card_widgets.dart';
 
 class CardViewScreen extends StatelessWidget {
   const CardViewScreen({super.key});
@@ -11,11 +12,13 @@ class CardViewScreen extends StatelessWidget {
         backgroundColor: Theme.of(context).colorScheme.inversePrimary,
       ),
       body: const Center(
-        child: Text(
-          'cardview',
-          style: TextStyle(fontSize: 24),
+        child:Column(
+          children: [
+            CardWidget(firstName: 'Sarjak',lastName: "Bhandari", city: "Kathmandu",),
+            CardWidget(firstName: "Ravi", city: 'Pokhara',)
+          ],
+        )
         ),
-      ),
-    );
+      );
   }
 }

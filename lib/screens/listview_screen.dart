@@ -42,7 +42,6 @@ class _ListViewScreenState extends State<ListViewScreen> {
     return Scaffold(
       appBar: AppBar(
         title: const Text('ListView'),
-        backgroundColor: Theme.of(context).colorScheme.inversePrimary,
       ),
       body: SingleChildScrollView(
         padding: const EdgeInsets.all(20.0),
@@ -51,6 +50,11 @@ class _ListViewScreenState extends State<ListViewScreen> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
+              Text("hello",
+                style: TextStyle(
+                  fontFamily:'OpenSansBold'
+                ),
+              ),
               const SizedBox(height: 20),
               TextFormField(
                 controller: _fnameController,
@@ -131,14 +135,6 @@ class _ListViewScreenState extends State<ListViewScreen> {
                       },
                       icon: const Icon(Icons.add),
                       label: const Text('Add Student'),
-                      style: ElevatedButton.styleFrom(
-                        padding: const EdgeInsets.symmetric(vertical: 15),
-                        shape: RoundedRectangleBorder(
-                          borderRadius: BorderRadius.circular(12),
-                        ),
-                        backgroundColor: Colors.blue,
-                        foregroundColor: Colors.white,
-                      ),
                     ),
                   ),
                   const SizedBox(width: 15),
@@ -154,15 +150,7 @@ class _ListViewScreenState extends State<ListViewScreen> {
                       },
                       icon: const Icon(Icons.visibility),
                       label: const Text('View Students'),
-                      style: ElevatedButton.styleFrom(
-                        padding: const EdgeInsets.symmetric(vertical: 15),
-                        shape: RoundedRectangleBorder(
-                          borderRadius: BorderRadius.circular(12),
-                        ),
-                        backgroundColor: Colors.orange,
-                        foregroundColor: Colors.white,
                       ),
-                    ),
                   ),
                 ],
               ),

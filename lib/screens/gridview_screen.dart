@@ -10,9 +10,24 @@ class GridViewScreen extends StatelessWidget {
         title: const Text('GridView'),
         backgroundColor: Theme.of(context).colorScheme.inversePrimary,
       ),
-      body: const Center(
-        child: Text('gridview', style: TextStyle(fontSize: 24)),
-      ),
-    );
-  }
+      body: GridView.count(
+          crossAxisCount: 3,
+          mainAxisSpacing: 8,
+          children: [
+            for(int i=0; i<11;i++)...{
+              SizedBox(
+
+                child:ElevatedButton(onPressed: () {},
+                    style: ElevatedButton.styleFrom(
+                      backgroundColor: Colors.grey,
+                      textStyle: TextStyle(
+                        color: Colors.white
+                      )
+                    ),
+                    child: Text("$i")),
+              )
+            }
+            ],)
+      );
+      }
 }

@@ -45,7 +45,7 @@ dev_dependencies:
   # package. See that file for information about deactivating specific lint
   # rules and activating additional ones.
   flutter_lints: ^6.0.0
-  uuid: ^3.0.7
+  uuid: ^4.5.2
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
 
@@ -73,10 +73,16 @@ flutter:
   # "family" key with the font family name, and a "fonts" key with a
   # list giving the asset and other descriptors for the font. For
   # example:
-  # fonts:
-  #   - family: Schyler
-  #     fonts:
-  #       - asset: fonts/Schyler-Regular.ttf
+  fonts:
+     - family: OpenSansBold
+       fonts:
+         - asset: assets/fonts/OpenSans-Bold.ttf
+     - family: OpenSansItalic
+       fonts:
+         - asset: assets/fonts/OpenSans-Italic.ttf
+     - family: OpenSansRegular
+       fonts:
+         - asset: assets/fonts/OpenSans-Regular.ttf
   #       - asset: fonts/Schyler-Italic.ttf
   #         style: italic
   #   - family: Trajan Pro
